@@ -29,4 +29,8 @@ La portada y la experiencia móvil están implementadas. Las fotografías, el lo
 
 Los recursos visuales actuales están identificados como provisionales en `public/images/` y deben sustituirse por materiales reales antes de una publicación comercial.
 
-Esta demo no está conectada a un sistema real de reservas ni se ha publicado.
+## Demo pública
+
+https://quirozstudio.github.io/irunazarra-demo/
+
+La demo está publicada con GitHub Pages mediante GitHub Actions. Sigue sin estar conectada a un sistema real de reservas.
