@@ -22,6 +22,8 @@ const navigation = [
   { label: 'Contacto', href: '#contacto' },
 ]
 
+const assetPath = (path: string) => `${import.meta.env.BASE_URL}${path}`
+
 const highlights = [
   { icon: Utensils, title: 'Cocina navarra', detail: 'Producto y raíz' },
   { icon: Sparkles, title: 'Pintxos de autor', detail: 'Pequeños bocados' },
@@ -96,7 +98,7 @@ function Hero() {
         alt="Pintxo servido sobre una barra de madera en un restaurante de ambiente cálido"
         className="hero__image"
         fetchPriority="high"
-        src="/images/pintxos/hero-provisional.webp"
+        src={assetPath('images/pintxos/hero-provisional.webp')}
       />
       <div className="hero__veil" />
       <div className="hero__content shell">
@@ -159,7 +161,7 @@ function EssenceSection() {
           <img
             alt="Sala de restaurante con piedra, madera y mesas vestidas de marfil"
             loading="lazy"
-            src="/images/restaurante/sala-provisional.webp"
+            src={assetPath('images/restaurante/sala-provisional.webp')}
           />
           <span className="provisional-stamp">imagen provisional</span>
         </div>
@@ -220,7 +222,7 @@ function RecognitionSection() {
         <img
           alt="Plato de producto de temporada servido en cerámica artesanal"
           loading="lazy"
-          src="/images/platos/plato-provisional.webp"
+          src={assetPath('images/platos/plato-provisional.webp')}
         />
         <span className="provisional-stamp">imagen provisional</span>
       </div>
